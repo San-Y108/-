@@ -6,6 +6,8 @@ import { SectionCard } from "@/components/ui/section-card";
 import { getSchoolDetail } from "@/lib/recommendation/engine";
 import type { RecommendationInput } from "@/lib/types";
 
+export const runtime = "edge";
+
 function parseInput(searchParams: Record<string, string | string[] | undefined>): RecommendationInput | undefined {
   const scoreValue = typeof searchParams.score === "string" ? searchParams.score : undefined;
   if (!scoreValue) {

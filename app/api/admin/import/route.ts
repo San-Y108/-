@@ -3,6 +3,8 @@ import { NextResponse } from "next/server";
 import { getRuntimeStore } from "@/lib/data/runtime-store";
 import type { School } from "@/lib/types";
 
+export const runtime = "edge";
+
 export async function POST(request: Request) {
   const { entityType, payload } = (await request.json()) as { entityType: string; payload: string };
 

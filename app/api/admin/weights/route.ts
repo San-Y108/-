@@ -3,6 +3,8 @@ import { NextResponse } from "next/server";
 import { getRuntimeStore } from "@/lib/data/runtime-store";
 import type { DimensionWeights } from "@/lib/types";
 
+export const runtime = "edge";
+
 export async function GET() {
   return NextResponse.json(getRuntimeStore().weights);
 }

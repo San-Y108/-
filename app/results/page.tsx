@@ -7,6 +7,8 @@ import { SectionCard } from "@/components/ui/section-card";
 import { buildRecommendationRun } from "@/lib/recommendation/engine";
 import type { RecommendationInput } from "@/lib/types";
 
+export const runtime = "edge";
+
 function buildPersonaReport(input: RecommendationInput) {
   const styleLabel =
     input.trainingPreference === "临床型"
